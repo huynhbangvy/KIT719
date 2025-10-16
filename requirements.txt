@@ -1,0 +1,9 @@
+gradio
+openai
+chromadb
+faiss-cpu
+sentence-transformers
+PyYAML
+requests
+pandas
+tqdm
